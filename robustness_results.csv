@@ -1,0 +1,121 @@
+Seed,Effectiveness,Controller,Recovery Time,Final Fatigue,Activation Duration,Stop Reason
+0,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+0,-0.5,Adaptive,46.25,0.12739929289515287,29.75,Insufficient recovery progress
+0,0.0,Original,30.75,0.09627809787382637,33.25,Recovery detected
+0,0.0,Adaptive,30.75,0.09627809787382637,19.5,Insufficient recovery progress
+0,0.7,Original,17.75,0.07903434940264897,19.25,Recovery detected
+0,0.7,Adaptive,17.75,0.07903434940264897,19.25,Recovery detected
+1,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+1,-0.5,Adaptive,37.0,0.10690164187540022,12.25,Insufficient recovery progress
+1,0.0,Original,30.75,0.09627809787382637,29.5,Recovery detected
+1,0.0,Adaptive,30.75,0.09627809787382637,23.75,Insufficient recovery progress
+1,0.7,Original,17.75,0.07997595752921804,18.0,Recovery detected
+1,0.7,Adaptive,17.75,0.07997595752921804,18.0,Recovery detected
+2,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+2,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+2,0.0,Original,30.75,0.09627809787382637,33.75,Recovery detected
+2,0.0,Adaptive,30.75,0.09627809787382637,21.0,Insufficient recovery progress
+2,0.7,Original,17.75,0.07756745216669154,21.25,Recovery detected
+2,0.7,Adaptive,17.75,0.07756745216669154,21.25,Recovery detected
+3,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+3,-0.5,Adaptive,37.75,0.10838815858741398,13.75,Insufficient recovery progress
+3,0.0,Original,30.75,0.09627809787382637,29.5,Recovery detected
+3,0.0,Adaptive,30.75,0.09627809787382637,18.25,Insufficient recovery progress
+3,0.7,Original,17.75,0.07997595752921804,18.0,Recovery detected
+3,0.7,Adaptive,17.75,0.07997595752921804,18.0,Recovery detected
+4,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+4,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+4,0.0,Original,30.75,0.09627809787382637,36.25,Recovery detected
+4,0.0,Adaptive,30.75,0.09627809787382637,21.25,Insufficient recovery progress
+4,0.7,Original,17.75,0.07738736588481794,21.5,Recovery detected
+4,0.7,Adaptive,17.75,0.07738736588481794,21.5,Recovery detected
+5,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+5,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+5,0.0,Original,30.75,0.09627809787382637,35.25,Recovery detected
+5,0.0,Adaptive,30.75,0.09627809787382637,21.25,Insufficient recovery progress
+5,0.7,Original,17.75,0.07903434940264897,19.25,Recovery detected
+5,0.7,Adaptive,17.75,0.07903434940264897,19.25,Recovery detected
+6,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+6,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+6,0.0,Original,30.75,0.09627809787382637,27.25,Recovery detected
+6,0.0,Adaptive,30.75,0.09627809787382637,22.75,Insufficient recovery progress
+6,0.7,Original,17.75,0.08016667415145068,17.75,Recovery detected
+6,0.7,Adaptive,17.75,0.08016667415145068,17.75,Recovery detected
+7,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+7,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+7,0.0,Original,30.75,0.09627809787382637,33.25,Recovery detected
+7,0.0,Adaptive,30.75,0.09627809787382637,26.75,Insufficient recovery progress
+7,0.7,Original,17.75,0.07792976389633019,20.75,Recovery detected
+7,0.7,Adaptive,17.75,0.07792976389633019,20.75,Recovery detected
+8,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+8,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+8,0.0,Original,30.75,0.09627809787382637,31.75,Recovery detected
+8,0.0,Adaptive,30.75,0.09627809787382637,23.0,Insufficient recovery progress
+8,0.7,Original,17.75,0.07702929541530483,22.0,Recovery detected
+8,0.7,Adaptive,17.75,0.07702929541530483,22.0,Recovery detected
+9,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+9,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+9,0.0,Original,30.75,0.09627809787382637,34.75,Recovery detected
+9,0.0,Adaptive,30.75,0.09627809787382637,24.75,Insufficient recovery progress
+9,0.7,Original,17.75,0.07774824902726254,21.0,Recovery detected
+9,0.7,Adaptive,17.75,0.07774824902726254,21.0,Recovery detected
+10,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+10,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+10,0.0,Original,30.75,0.09627809787382637,38.0,Recovery detected
+10,0.0,Adaptive,30.75,0.09627809787382637,22.0,Insufficient recovery progress
+10,0.7,Original,17.75,0.07847869109281629,20.0,Recovery detected
+10,0.7,Adaptive,17.75,0.07847869109281629,20.0,Recovery detected
+11,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+11,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+11,0.0,Original,30.75,0.09627809787382637,31.75,Recovery detected
+11,0.0,Adaptive,30.75,0.09627809787382637,19.25,Insufficient recovery progress
+11,0.7,Original,17.75,0.07978604941064349,18.25,Recovery detected
+11,0.7,Adaptive,17.75,0.07978604941064349,18.25,Recovery detected
+12,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+12,-0.5,Adaptive,39.75,0.11257764984646479,17.75,Insufficient recovery progress
+12,0.0,Original,30.75,0.09627809787382637,26.25,Recovery detected
+12,0.0,Adaptive,30.75,0.09627809787382637,20.75,Insufficient recovery progress
+12,0.7,Original,20.25,0.08333441504753034,13.75,Recovery detected
+12,0.7,Adaptive,20.25,0.08333441504753034,13.75,Recovery detected
+13,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+13,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+13,0.0,Original,30.75,0.09627809787382637,34.5,Recovery detected
+13,0.0,Adaptive,30.75,0.09627809787382637,22.5,Insufficient recovery progress
+13,0.7,Original,17.75,0.07738736588481794,21.5,Recovery detected
+13,0.7,Adaptive,17.75,0.07738736588481794,21.5,Recovery detected
+14,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+14,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+14,0.0,Original,30.75,0.09627809787382637,34.25,Recovery detected
+14,0.0,Adaptive,30.75,0.09627809787382637,20.5,Insufficient recovery progress
+14,0.7,Original,17.75,0.07774824902726254,21.0,Recovery detected
+14,0.7,Adaptive,17.75,0.07940862813147183,18.75,Insufficient recovery progress
+15,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+15,-0.5,Adaptive,48.75,0.13474881479229267,34.75,Insufficient recovery progress
+15,0.0,Original,30.75,0.09627809787382637,32.5,Recovery detected
+15,0.0,Adaptive,30.75,0.09627809787382637,22.5,Insufficient recovery progress
+15,0.7,Original,17.75,0.07847869109281629,20.0,Recovery detected
+15,0.7,Adaptive,17.75,0.07847869109281629,20.0,Recovery detected
+16,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+16,-0.5,Adaptive,44.5,0.12301754831175334,26.5,Insufficient recovery progress
+16,0.0,Original,30.75,0.09627809787382637,29.25,Recovery detected
+16,0.0,Adaptive,30.75,0.09627809787382637,24.5,Insufficient recovery progress
+16,0.7,Original,17.75,0.07940862813147183,18.75,Recovery detected
+16,0.7,Adaptive,17.75,0.07940862813147183,18.75,Recovery detected
+17,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+17,-0.5,Adaptive,36.75,0.10665818239072834,12.0,Insufficient recovery progress
+17,0.0,Original,30.75,0.09627809787382637,32.25,Recovery detected
+17,0.0,Adaptive,30.75,0.09627809787382637,21.25,Insufficient recovery progress
+17,0.7,Original,17.75,0.0788483695432152,19.5,Recovery detected
+17,0.7,Adaptive,17.75,0.0788483695432152,19.5,Recovery detected
+18,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+18,-0.5,Adaptive,38.0,0.10914828880037392,14.5,Insufficient recovery progress
+18,0.0,Original,30.75,0.09627809787382637,29.75,Recovery detected
+18,0.0,Adaptive,30.75,0.09627809787382637,24.75,Insufficient recovery progress
+18,0.7,Original,17.75,0.07903434940264897,19.25,Recovery detected
+18,0.7,Adaptive,17.75,0.07903434940264897,19.25,Recovery detected
+19,-0.5,Original,51.75,0.1433499985464331,40.0,Maximum duration reached
+19,-0.5,Adaptive,39.75,0.11230581436007657,17.5,Insufficient recovery progress
+19,0.0,Original,30.75,0.09627809787382637,32.25,Recovery detected
+19,0.0,Adaptive,30.75,0.09627809787382637,24.5,Insufficient recovery progress
+19,0.7,Original,17.75,0.07774824902726254,21.0,Recovery detected
+19,0.7,Adaptive,17.75,0.07774824902726254,21.0,Recovery detected

@@ -1,0 +1,7 @@
+Effectiveness,Controller,Final Fatigue,Recovery Time (s),Activation Duration (s),Stop Reason
+-0.5,Original,0.1433499985464331,51.75,40.0,Maximum duration reached
+-0.5,Adaptive,0.1302469049702246,47.25,31.75,Insufficient recovery progress
+0.0,Original,0.09627809787382637,30.75,36.75,Recovery detected
+0.0,Adaptive,0.09627809787382637,30.75,22.5,Insufficient recovery progress
+0.7,Original,0.07685129644436717,17.75,22.25,Recovery detected
+0.7,Adaptive,0.07685129644436717,17.75,22.25,Recovery detected
